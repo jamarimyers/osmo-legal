@@ -1,7 +1,7 @@
 # Osmo Privacy Policy
 
 **Effective Date:** October 31, 2026  
-**Last Updated:** November 15, 2026
+**Last Updated:** December 22, 2026
 
 ## At a Glance
 
@@ -113,7 +113,7 @@ A school or team that buys or provides Osmo does not get access to your raw WHOO
 
 Osmo asks for a team access code when you create an account. If you do not have one, you can ask for access through a request form in the app before you have an account. The form asks for your name, email address, school, team and the wearable you use, and, if you choose, how you heard about Osmo. It also asks you to confirm that you are 18 or older and that you have read this Privacy Policy. The form also has an optional box for email updates, which stays unticked unless you tick it (see G below).
 
-We use this information to review your request and, where we can, to email you an access code. That email is sent through our email provider, Resend (see Section 6), and can mention your first name, school, sport and how you heard about Osmo. It is stored in Osmo's database, is reviewed only by us, and is not shown to coaches or other users. Section 10 explains how long requests are kept.
+We use this information to review your request and, where we can, to email you an access code. That email is sent through our email provider, Resend (see Section 6), and can mention your first name, school, sport and how you heard about Osmo. It is stored in Osmo's database, is seen only by people who work on Osmo and need it (see Section 12), and is not shown to coaches or other users. Section 10 explains how long requests are kept.
 
 ### G. Email Updates
 
@@ -393,7 +393,8 @@ We use administrative, technical and organizational safeguards designed to prote
 * WHOOP and Apple authorization tokens stored by Osmo are encrypted at rest with AES-256-GCM.  
 * Osmo's database provider, Supabase, states that it encrypts all customer data at rest with AES-256 and in transit with TLS.  
 * Information travels between the app, our server and our providers over encrypted connections.  
-* Access to production systems is limited to authorized people and systems that need it.
+* Access to production systems is limited to authorized people and systems that need it. Those people are Osmo's founder and team members, including contractors, who have agreed in writing to keep information confidential.  
+* Starting December 29, 2026, team members who help athletes get started and follow up can see your name, email address, school, team and sign-up date, how far you got in setup, whether you have done a check-in, how many days you have used Osmo, the dates you were last active and last did a practice, and whether you turned off our emails. That view does not include your check-in answers, moods, journal, feedback notes or WHOOP numbers.
 
 No method of sending or storing information is completely secure, so we cannot guarantee absolute security. If we learn of a security incident affecting your personal information, we will investigate it and notify you and others as the law requires.
 
@@ -455,6 +456,7 @@ We may update this Privacy Policy when Osmo, our practices or the law changes. W
 
 Recent changes:
 
+* December 22, 2026: said who on the Osmo team, including contractors, can see an athlete's name, email address and activity in the app, and what that view leaves out. That access starts on December 29, 2026.
 * November 15, 2026: Osmo can now email your access code through Resend, its email provider. Described what that email can include, what Resend receives and the record we keep of it.
 * October 31, 2026: published a separate Consumer Health Data Privacy Policy for Washington, Nevada and similar state laws. Limited how health information is used: apart from improving Osmo with records of which features and practices you use, research and product development use only de-identified information, unless you consent. Corrected where to find Delete account in the app.
 * October 31, 2026 (update to Osmo app version 1.0.3): described how the app filters error reports on your phone before they are sent to Sentry, and the two limits of that filtering.
