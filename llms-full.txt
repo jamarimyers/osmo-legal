@@ -28,14 +28,14 @@ Status: available on the App Store for iPhone (https://apps.apple.com/us/app/osm
 
 - Legal name: Stateframe Technologies, Inc.
 - Founder: Jamari Myers. Founder story: https://osmoperformance.com/founder
-- Contact: jamari@osmoperformance.com
+- Contact: support@osmoperformance.com
 - Support: https://osmoperformance.com/support
 
 ## Frequently asked questions
 
 ### What is Osmo?
 
-Osmo is a daily check-in app for college athletes, made by Osmo Performance (Stateframe Technologies, Inc.). You take about 90 seconds to say how you feel, Osmo reads that next to your wearable data if you have it, and you get one practice to try before training or competition. Athletic departments bring it to their teams.
+Osmo is a daily check-in app for college athletes, made by Osmo Performance (Stateframe Technologies, Inc.). You take about a minute to say how you feel, Osmo reads that next to your wearable data if you have it, and you get one practice to try before training or competition. Athletic departments bring it to their teams.
 
 ### Who is Osmo for?
 
@@ -51,15 +51,31 @@ No. Osmo is a performance and well-being coaching tool. It isn't therapy, counse
 
 ### How does the daily check-in work?
 
-You rate ten feeling words on a 1 to 5 scale: alert, excited, enthusiastic, inspired, determined, distressed, upset, hostile, scared and nervous. Add a note if you want. Osmo puts your answers next to your wearable data, if you've connected one, and suggests one practice for the day, like box breathing, a 5-4-3-2-1 grounding reset or a pre-competition routine. When you finish, you can mark how it went.
+You rate ten feeling words on a 1 to 5 scale: alert, excited, enthusiastic, inspired, determined, distressed, upset, afraid, scared and nervous. Add a note if you want. Osmo puts your answers next to your wearable data, if you've connected one, and suggests one practice for the day, like box breathing, a 5-4-3-2-1 grounding reset or a pre-competition routine. When you finish, you can mark how it went.
+
+### What practices are in Osmo?
+
+Short guided ones, most of them one to seven minutes: box breathing, 4-7-8 breathing, a grounding reset, muscle relaxation, a body scan, visualization for the night before or the next play, and a routine for right before you compete. Osmo suggests one after your check-in, and you can open any of them yourself in Playbook.
+
+### What can I do when I'm nervous before a game?
+
+Being nervous before a game is normal, and you can be nervous and ready at the same time. Pick one short practice and use it on ordinary days first, so it isn't new on game day. In Osmo that could be Grounding Reset, about two minutes: name what you can see, feel your feet on the floor, pick one action you control. If nerves are getting in the way outside of sports, talk to your team's sports medicine or counseling staff.
 
 ### What can my coach see?
 
-Nothing, until you decide otherwise. Sharing is off by default, and you turn it on coach by coach, only for coaches on your team. A coach you share with sees a summary: readiness, sleep and recovery labels if you use a wearable, whether you checked in today, your check-in streak and the day you last finished a practice. They never see your raw wearable numbers, your check-in answers, your journal or your reflections. You can switch sharing off whenever you want.
+Nothing, until you decide otherwise. Sharing is off by default, and you turn it on coach by coach, only for coaches on your team. A coach you share with sees your name and a summary: readiness, sleep and recovery labels if you use a wearable, your status, whether you checked in today, your check-in streak and the day you last finished a practice. They see the last 14 days, including days before you shared. They also see a note after 3 days without a check-in, and an alert after 3 Recover today days in a row or when a streak of 5 or more days ends. They never see your raw wearable numbers, your check-in answers, your journal or your reflections. You can switch sharing off whenever you want.
+
+### Can my coach make me share?
+
+Only you can turn sharing on in the app, coach by coach, and you can turn it off whenever you want. The app shows a coach who shares with them and how many athletes on the team do. It doesn't list who hasn't, though a coach who knows the roster could work it out.
 
 ### Is my data private?
 
 Yes, and private is the default. Osmo doesn't sell your personal information, doesn't use it for advertising and doesn't run ads at all. You can disconnect your wearable or delete your account from inside the app: Profile, then Settings, then Delete account. The full details are in the Privacy Policy and the Consumer Health Data Privacy Policy at legal.osmoperformance.com.
+
+### What happens to my data if I leave my team?
+
+Sharing through that team ends, so its coaches stop seeing your summary unless you also share with them through another team. Your check-ins and journal stay in your account until you delete them or delete the account.
 
 ### Do I need a wearable to use Osmo?
 
@@ -69,17 +85,29 @@ No. Without one, Osmo runs on your check-in alone, and you get the same practice
 
 PANAS is the Positive and Negative Affect Schedule, a mood questionnaire that psychologists David Watson, Lee Anna Clark and Auke Tellegen published in 1988. It splits mood into two separate dials: positive affect (alert, inspired, determined) and negative affect (upset, nervous, scared). You can be high on both at once, fired up and nervous in the same breath. Researchers have used it for decades. Osmo's check-in borrows ten of its words. It tells you how you feel. It isn't a diagnosis, and it doesn't predict how you'll play.
 
+### Is Osmo based on research?
+
+The check-in and the practices draw on published research. Studies link slow breathing with feeling more relaxed, and relaxation training with lower reported anxiety, mostly in people who aren't athletes. No study has tested Osmo itself. The studies behind each practice: https://osmoperformance.com/departments
+
 ### How much does Osmo cost?
 
-Athletes don't pay. Your athletic department brings Osmo to its programs, and you join with the team code your program shares. If you work in a department and want to try it, request a pilot at osmoperformance.com/departments.
+Athletes don't pay. Your athletic department brings Osmo to its programs, and you join with the team code your program shares. If you work in a department and want to try it, request a pilot at https://osmoperformance.com/departments
+
+### How does a team start with Osmo?
+
+It starts with a call. You tell us about your teams, and we agree what a pilot should show. Each team gets an access code, coaches and staff get their own accounts, and athletes download the app, enter the code and decide what to share. Then we review how it went with you. Request a pilot at https://osmoperformance.com/departments
 
 ### How do I get Osmo?
 
-Download Osmo Performance from the App Store on your iPhone, then join your team with the code your program shares. No code yet? Tap Need a code? on the first screen to ask for one. If your program isn't on Osmo yet, point your coach or department to osmoperformance.com/departments.
+Download Osmo Performance from the App Store on your iPhone, then join your team with the code your program shares. No code yet? Tap Need a code? on the first screen to ask for one. If your program isn't on Osmo yet, point your coach or department to https://osmoperformance.com/departments
+
+### Is Osmo on Android?
+
+No. Osmo is on iPhone, through the App Store.
 
 ### Who makes Osmo?
 
-Stateframe Technologies, Inc. The founder, Jamari Myers, grew up playing football and basketball in Lynn, Massachusetts, and went on to play Division I football at Brown University. The rest of the story is at osmoperformance.com/founder.
+Stateframe Technologies, Inc. The founder, Jamari Myers, grew up playing football and basketball in Lynn, Massachusetts, and went on to play Division I football at Brown University. The rest of the story: https://osmoperformance.com/founder
 
 ### Is Osmo Performance the same as the Osmo camera, the Osmo learning games or Osmo Nutrition?
 
