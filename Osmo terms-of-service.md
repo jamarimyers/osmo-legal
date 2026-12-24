@@ -1,7 +1,7 @@
 # **Osmo Terms of Service**
 
 **Effective Date: August 26, 2026**  
-**Last Updated: August 26, 2026**
+**Last Updated: December 24, 2026**
 
 **These Terms of Service ("Terms") govern access to and use of Osmo, including the Osmo mobile application, websites, software, content, features, and related services (collectively, the "Services").**
 
@@ -98,7 +98,7 @@
 
 **Coach-facing features are designed not to provide coaches or athletic department personnel with raw WHOOP biometric values.**
 
-**Every table storing raw WHOOP biometric values has row-level security enabled with no policy granting coach access, so a coach's own database credential is denied those rows at the database layer. Coach-facing API requests are served by a privileged backend service that queries only Osmo-derived summary tables and returns an explicit allow-list of non-raw fields.**
+**Every table storing raw WHOOP biometric values has row-level security enabled with no policy granting coach access, so a coach's own database credential is denied those rows at the database layer. Osmo's server reads athlete summaries for a coach with that coach's own database permissions, through Osmo-derived summary columns and limited database functions, and returns an explicit allow-list of non-raw fields.**
 
 **An Institution's purchase of the Services does not independently authorize such sharing.**
 

@@ -1,7 +1,7 @@
 # Osmo Consumer Health Data Privacy Policy
 
 **Effective Date:** October 31, 2026  
-**Last Updated:** October 31, 2026
+**Last Updated:** December 24, 2026
 
 ## 1. About This Policy
 
@@ -14,7 +14,7 @@ This policy explains how Stateframe Technologies, Inc. ("Stateframe," "we" or "u
 ### What we collect
 
 * **WHOOP data, if you connect WHOOP:** heart rate variability (HRV), resting heart rate, average and maximum heart rate, recovery, sleep duration, sleep performance and sleep stages, WHOOP cycles (each runs from one sleep to the next), day strain, blood oxygen (SpO2), skin temperature, respiratory rate and day energy expenditure.  
-* **What you enter in Osmo:** your check-in answers about how you feel, the emotions and situations you log, how you felt before and after an exercise, notes, journal entries and written reflections.  
+* **What you enter in Osmo:** your check-in answers about how you feel, where in your body you feel it and how it feels (if you mark this after a check-in), the emotions and situations you log, how you felt before and after an exercise, notes, journal entries, written reflections, My lines and your Weekly Focus.  
 * **What Osmo works out from that information:** readiness labels (Push today, Train smart today or Recover today), the direction of your HRV trend, a quality label for your sleep, daily briefings, recommendations and alerts.  
 * **Records of how you use Osmo's practices:** which exercises and modules you start and complete, your check-in activity and streaks, and app activity records. Even a record that you opened a practice can count as health data under these laws.
 
@@ -45,11 +45,11 @@ Osmo stores consumer health data in its database, which Supabase hosts in the Un
 
 ### Coaches you choose
 
-Nothing is shared with a coach until you turn on sharing with that coach. Once you do, the coach can see your name and email address, whether you checked in today, your check-in streak, the day you were last active, whether your latest summary is up to date, and an alert when a streak of 5 or more days ends.
+Nothing is shared with a coach until you turn on sharing with that coach. Once you do, the coach can see your name, whether you checked in today, your streak (days with both a check-in and a practice), the day you last finished a practice, whether your latest summary is up to date, a note when you have not checked in for 3 days, and an alert when a streak of 5 or more days ends. When you turn sharing on, that coach can see the past 14 days, including days before you shared or while sharing was off.
 
-If you also confirm that labels from your WHOOP data can be shared, the coach can see your readiness label for today and the last 14 days, the direction of your HRV trend, a quality label for your sleep, and an alert when you have been at Recover today for three days in a row.
+If WHOOP is connected, turning on sharing also shares labels made from your WHOOP data. The coach can then see your readiness label for today and the last 14 days, the direction of your HRV trend, a quality label for your sleep, and an alert when you have been at Recover today for three days in a row. If you connect WHOOP after you start sharing, these labels are shared from then on.
 
-Coaches also see combined practice results for their team, with no names or individual scores. Coaches never see your raw WHOOP values, journal entries, reflections or check-in answers. The Privacy Policy's [section on what coaches can see](https://legal.osmoperformance.com/privacy/#s7) has the complete list.
+Coaches never see your raw WHOOP values, journal entries, reflections or check-in answers. The Privacy Policy's [section on what coaches can see](https://legal.osmoperformance.com/privacy/#s7) has the complete list.
 
 ### Service providers
 
@@ -58,8 +58,9 @@ These service providers handle consumer health data on our behalf, under contrac
 * **Supabase** (database and sign-in) stores it.  
 * **Railway** (server hosting) handles it while Osmo's server processes requests from the app.  
 * **Sentry** (error monitoring) receives error reports. Osmo removes health values and written text from most reports before they are sent, but some crash reports and other details can still get through. The Privacy Policy's [section on error monitoring](https://legal.osmoperformance.com/privacy/#s6) explains the limits.  
-* **Expo** (push notifications) receives the text of each notification, if you allow notifications, and passes it to Apple's or Google's notification service. Notifications do not include WHOOP values, but a reminder can say whether you have finished today's check-in or practice.  
-* **Upstash** (background jobs) receives account and WHOOP connection identifiers so it can schedule WHOOP syncs. It does not receive WHOOP health values.
+* **Expo** (push notifications) receives the text of each notification, if you allow notifications, and passes it to Apple's or Google's notification service. Notifications do not include WHOOP values, but a reminder can say whether you have finished today's check-in or practice, and a Weekly Focus reminder can name the area you chose and how many days you marked.  
+* **Upstash** (background jobs) receives account and WHOOP connection identifiers so it can schedule WHOOP syncs. It does not receive WHOOP health values.  
+* **Resend** (email) delivers follow-up emails from the Osmo team. An email can say that you have not opened Osmo for a while. Some follow-up emails are sent from a team member's Osmo mailbox, which Google provides, so Google handles those. It does not receive check-in answers, journal entries, readiness labels or WHOOP data.
 
 The full list of service providers, and what each one receives, is at [legal.osmoperformance.com/subprocessors](https://legal.osmoperformance.com/subprocessors/).
 
@@ -73,7 +74,7 @@ We do not share consumer health data with related companies (affiliates), and we
 
 ## 5. Your Consent and Choices
 
-We collect consumer health data only as needed to provide the features you ask for, such as connecting WHOOP or completing a check-in. Sharing with a coach is off until you turn it on, and labels from your WHOOP data need a separate confirmation. If we want to collect, use or share consumer health data in a way this policy does not describe, we will tell you and ask for your consent first.
+We collect consumer health data only as needed to provide the features you ask for, such as connecting WHOOP or completing a check-in. Sharing with a coach is off until you turn it on, and turning it on also shares labels from your WHOOP data if WHOOP is connected. If we want to collect, use or share consumer health data in a way this policy does not describe, we will tell you and ask for your consent first.
 
 You can withdraw your consent at any time:
 
@@ -87,7 +88,7 @@ You can withdraw your consent at any time:
 You have the right to:
 
 * Confirm whether we collect, share or sell your consumer health data, and get a copy of it, together with a list of every third party and affiliate we have shared it with and an email address or online way to contact each one  
-* See and correct it. Much of it is shown in the app, and you can download your WHOOP records (Profile, then Settings, then WHOOP). To correct anything, email us.  
+* See and correct it. Much of it is shown in the app, and you can download your WHOOP records (Profile, then Settings, then WHOOP). You can delete a check-in or a journal entry in the app. To correct anything else, email us.  
 * Withdraw your consent, or ask us to stop collecting or sharing it  
 * Have your consumer health data deleted
 
