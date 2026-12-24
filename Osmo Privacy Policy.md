@@ -1,7 +1,7 @@
 # Osmo Privacy Policy
 
 **Effective Date:** October 31, 2026  
-**Last Updated:** December 22, 2026
+**Last Updated:** December 24, 2026
 
 ## At a Glance
 
@@ -13,7 +13,7 @@ This summary covers the main points. The full policy below is what governs.
 * **Your health data is used to run Osmo for you,** and coaches see only what you choose to share. Our [Consumer Health Data Privacy Policy](https://legal.osmoperformance.com/health-data/) explains what health data we collect, who receives it and your rights over it.
 * **We do not sell your personal information,** and we do not use it for advertising. Osmo has no ads and does not track you across other companies' apps or websites.
 * **We use a small set of service providers** to run Osmo. Each one is listed, with what it receives, at [legal.osmoperformance.com/subprocessors](https://legal.osmoperformance.com/subprocessors/).
-* **Email updates are optional.** Osmo emails you product updates and community news only if you ask for them and confirm by email. Every update email has a one-click unsubscribe link.
+* **Email updates are optional and not offered yet.** When they are, Osmo will send them only if you ask for them and confirm by email. Every update email will have a one-click unsubscribe link.
 * **You can delete your account at any time** in the app: Profile, then Settings, then Delete account. Deletion starts right away and cannot be undone.
 * **Osmo is not medical care** and is not an emergency service. If you are in crisis, call or text 988 in the United States, or call your local emergency number.
 
@@ -29,7 +29,7 @@ Osmo can connect to other services, such as WHOOP, if you choose to connect them
 
 Osmo is only for people who are 18 or older. By creating an account, you confirm that you are at least 18.
 
-Osmo asks you to confirm that you are 18 or older when you first sign in. You do not need to enter your birth date to confirm. If you choose to add a date of birth to your profile, the app does not accept a date that would make you younger than 18.
+Osmo asks you to confirm that you are 18 or older when you first sign in. The app asks for your birth date and works out your age on your phone. That date is not sent to Osmo: Osmo saves only that you confirmed you are 18 or older. If you separately choose to add a date of birth to your profile, Osmo stores it, and the app does not accept a date that would make you younger than 18.
 
 Osmo is not directed to children under 18, and we do not knowingly collect personal information from anyone under 18. If we learn that someone under 18 has given us personal information, we will take reasonable steps to delete it and close the account, subject to applicable law. Section 11 explains the record we keep when an account is closed for this reason.
 
@@ -45,12 +45,14 @@ What we collect depends on how you use Osmo, which features you turn on, which s
 * How you sign in: an email address with a one-time sign-in code, an optional password, Apple or Google, and the identifiers those services give Osmo. If you create a password, our authentication provider stores it in hashed form, and Osmo never sees or stores it in readable form  
 * For Apple sign-in, an encrypted Apple authorization token, which Osmo keeps only so it can revoke its access if you delete your account  
 * Sport  
-* Team or school  
+* Position or event, if you choose to add it  
+* Team, and your school if you choose to add it  
 * Time zone  
 * Date of birth, only if you choose to enter it  
 * Your confirmation that you are 18 or older  
 * Display name  
 * Onboarding and account status  
+* Which wearable you use, if you tell Osmo  
 * Other profile information you choose to add
 
 ### B. Information From WHOOP
@@ -78,13 +80,20 @@ Osmo uses only your own HRV history and baseline to decide your state and what t
 ### C. Information You Give Osmo
 
 * Check-in answers. The check-in is a short self-reflection based on the Positive and Negative Affect Schedule (PANAS), a list of positive and negative feelings. It is not a clinical or diagnostic assessment  
+* Where in your body you feel it, and how it feels, if you choose to mark this after a check-in. Deleting the check-in deletes it  
 * Emotional states and emotional-context choices  
 * Optional notes  
+* Up to three short lines you write for yourself (My lines). Coaches do not see them  
 * Journal entries and written reflections  
-* Exercise answers, and how you felt before and after an exercise  
+* Exercise answers, such as how tense your body feels, and how you felt before and after an exercise  
 * Which modules and exercises you complete  
-* Feedback, survey answers and ratings of how useful a practice was  
+* Your Weekly Focus, if you use it: the focus you write, your plan for it, your daily answers, your weekly review and your practice-minutes goal  
+* Feedback, survey answers and ratings of how useful a practice was. Osmo's founder reads the feedback notes you send. Coaches do not see them  
 * Anything else you choose to submit in the app
+
+If you dictate instead of typing, your phone turns your speech into text on the phone itself. Osmo does not receive or keep the audio.
+
+If you add the Today widget, the app saves a small summary on your phone: whether you checked in and practiced today, your streak and your week. Your readiness label appears only if you turn that on. Anyone who can see your Home Screen or Lock Screen can read the widget. The widget sends nothing.
 
 Some of this stays private to you and is never shown to coaches. Section 7 explains what is private.
 
@@ -111,17 +120,21 @@ A school or team that buys or provides Osmo does not get access to your raw WHOO
 
 ### F. Requests for Access
 
-Osmo asks for a team access code when you create an account. If you do not have one, you can ask for access through a request form in the app before you have an account. The form asks for your name, email address, school, team and the wearable you use, and, if you choose, how you heard about Osmo. It also asks you to confirm that you are 18 or older and that you have read this Privacy Policy. The form also has an optional box for email updates, which stays unticked unless you tick it (see G below).
+Osmo asks for a team access code when you create an account. If you do not have one, you can ask for access through a request form in the app before you have an account. The form asks for your name, email address, school, team and the wearable you use, and, if you choose, how you heard about Osmo. It also asks you to confirm that you are 18 or older and that you have read this Privacy Policy. The form does not currently offer email updates (see G below).
 
 We use this information to review your request and, where we can, to email you an access code. That email is sent through our email provider, Resend (see Section 6), and can mention your first name, school, sport and how you heard about Osmo. It is stored in Osmo's database, is seen only by people who work on Osmo and need it (see Section 12), and is not shown to coaches or other users. Section 10 explains how long requests are kept.
 
 ### G. Email Updates
 
-If you choose, Osmo emails you product updates, news about the mental side of sport, tools, reading and other community content ("email updates"). You can ask for them by ticking the optional box on the access request form or by turning on Email updates in the app's Settings. We then send one email to that address with a link to confirm it is yours. Until you confirm, we send nothing else.
+If you choose, Osmo emails you product updates, news about the mental side of sport, tools, reading and other community content ("email updates"). The current version of the app does not offer them yet. When it does, you can ask for them by ticking an optional box on the access request form or by turning on Email updates in the app's Settings. We then send one email to that address with a link to confirm it is yours. Until you confirm, we send no email updates.
 
 For email updates we keep your email address, whether you are subscribed, and a record of your choice: when and where you made it (the request form or Settings), the wording you agreed to, when you confirmed, and when and how you unsubscribed. We also keep a record of which update emails were sent to you. We do not use your check-ins, journal entries, readiness labels, WHOOP data or other app activity to decide what to send, and update emails never include that information. Osmo does not track whether you open update emails or click their links.
 
 Email updates are separate from your access request and your account. Not choosing them, or unsubscribing later, does not affect your access request or how you use Osmo.
+
+### H. Follow-Up Emails From the Osmo Team
+
+Someone on the Osmo team may email you about your own use of Osmo, for example to help you get started or to ask how it is going. We use your name, your email address, when you signed up, how far you got in setup, whether you have done a check-in and when you last used the app to decide who to write to. We do not use your check-in answers, journal entries, readiness labels or WHOOP data, and these emails never include them. They are separate from email updates. If you reply asking us to stop, we will not send you another.
 
 ## 4. Sources of Information
 
@@ -149,6 +162,7 @@ We use personal information to:
 * Review requests for access and send access codes  
 * Send service messages and notifications  
 * Send email updates, if you ask for them and confirm  
+* Email you about your own use of Osmo, to help you get started or ask how it is going  
 * Answer support requests  
 * Find and fix crashes, errors and performance problems  
 * Improve Osmo's features, reliability and accessibility  
@@ -219,9 +233,9 @@ Even with these steps, an error report can occasionally include other informatio
 
 **AI features.** This release of Osmo does not include Ozzy, the AI companion, and Osmo does not send your information to an AI model provider. If we offer Ozzy or another AI feature, we will update this Privacy Policy and the list of service providers before it is available, and it will require a separate in-app acknowledgement.
 
-**Push notifications.** If you allow notifications, Osmo sends the notification text and your device's push token to Expo's push service, which delivers the notification through Apple's or Google's notification service. Morning notifications use generic wording and do not include WHOOP values.
+**Push notifications.** If you allow notifications, Osmo sends the notification text and your device's push token to Expo's push service, which delivers the notification through Apple's or Google's notification service. Notifications do not include WHOOP values, check-in answers or anything you wrote. Morning notifications use generic wording. A reminder can say whether you have finished today's check-in or practice, and a Weekly Focus reminder can name the area you chose, such as recovery or mindset, and how many days you marked.
 
-**Email from Osmo.** Osmo uses Resend to send email updates, the one email that asks you to confirm them, and the email that answers an access request with your access code. For email updates, Resend receives your email address, whether you are subscribed, and the content of each email sent to you. For an access request, Resend receives your email address and the content of that email, which can include your first name, school, sport and how you heard about Osmo. Resend tells us if an email bounces or is marked as spam so we can stop sending to that address. Resend does not receive anything from your Osmo app activity. Your sign-in code email is sent by Supabase, not Resend.
+**Email from Osmo.** Osmo uses Resend to send your sign-in code, the email that answers an access request with your access code, follow-up emails from the Osmo team (see Section 3, part H), and email updates with the one email that asks you to confirm them. For a sign-in code, Resend receives your email address and the email with the code, which Supabase creates. For a follow-up email, Resend receives your email address and the content of that email, which can include your first name and can say that you have not opened Osmo for a while. Some follow-up emails are sent from a team member's Osmo mailbox, which Google provides, so Google handles those. For email updates, Resend receives your email address, whether you are subscribed, and the content of each email sent to you. For an access request, Resend receives your email address and the content of that email, which can include your first name, school, sport and how you heard about Osmo. Resend tells us if an email bounces or is marked as spam so we can stop sending to that address. Resend does not receive your check-in answers, journal entries, readiness labels or WHOOP data.
 
 ### B. Coaches and Athletic Department Staff
 
@@ -261,13 +275,14 @@ You can download the WHOOP records Osmo holds about you from the app: Profile, t
 
 ### What Coaches Can See
 
-A coach sees information about you only after you turn on sharing with that coach. Sharing is off by default, and joining a team does not share anything by itself. You can turn sharing off at any time, and you then leave that coach's list. Once you share with a coach, that coach can see:
+A coach sees information about you only after you turn on sharing with that coach. Sharing is off by default, and joining a team does not share anything by itself. You can turn sharing off at any time, and you then leave that coach's list. Sharing also ends when you or the coach leaves the team you share through. When you turn sharing on, that coach can see the past 14 days, including days before you shared or while sharing was off. Once you share with a coach, that coach can see:
 
-* Your name and email address  
-* The day you were last active (never the time of day)  
+* Your name  
+* The day you last finished a practice (never the time of day)  
 * Whether you checked in today (yes or no)  
-* Your check-in streak, including your streak for each of the last 14 days  
+* Your streak, which counts days with both a check-in and a practice, for each of the last 14 days  
 * Whether your latest summary is current or out of date  
+* A note when you have not checked in for 3 days  
 * An alert when a streak of 5 or more days ends
 
 If your choice to share is recorded in Osmo's consent log (its record of what you agreed to share; the in-app sharing screen tells you these labels come from your WHOOP data), the coach can also see labels that Osmo creates from your WHOOP data. They are labels only, never raw values:
@@ -275,6 +290,8 @@ If your choice to share is recorded in Osmo's consent log (its record of what yo
 * Your readiness label (Push today, Train smart today or Recover today), for today and for the last 14 days  
 * A direction label for your HRV trend and a quality label for your sleep  
 * An alert when you have been at Recover today for three days in a row
+
+If you connect WHOOP after you start sharing, these labels are shared from then on.
 
 A coach sees only the first list if:
 
@@ -284,10 +301,7 @@ A coach sees only the first list if:
 
 If Osmo cannot read the consent log or your WHOOP connection, it withholds the WHOOP labels.
 
-Coaches also see two kinds of team-level information:
-
-* Counts of how many athletes on their team have joined, confirmed and are sharing. Athletes who are not sharing are never named.  
-* Combined practice results: the average change in how athletes said they felt before and after a practice, grouped by type of practice and combined across the athletes sharing with that coach. No names and no individual scores are shown.
+Coaches also see counts of how many athletes on their team have joined, confirmed and are sharing. Athletes who are not sharing are never named.
 
 ### What Coaches Never See
 
@@ -295,7 +309,9 @@ Coaches also see two kinds of team-level information:
 * WHOOP authorization credentials or tokens  
 * Your journal entries or reflection text  
 * Your check-in answers, individual item responses, scores or exact check-in times  
-* Which practices you did or when you did them  
+* Which practices you did, or the time you did them  
+* Your body map, Weekly Focus or feedback notes  
+* Your email address, your school, or the position or event you typed  
 * Your date of birth, push token or sign-in identifiers
 
 Limits on coach access to raw WHOOP values are enforced by access controls in Osmo's database, not only by what the app's screens show.
@@ -321,6 +337,8 @@ How long we keep WHOOP information is also subject to applicable law and to WHOO
 
 Osmo uses software rules and calculations to turn your information into recommendations, readiness labels, summaries and trends.
 
+Osmo uses the times you usually check in or mark your Weekly Focus to choose when to remind you. You can pick your own check-in reminder time in Settings.
+
 These outputs are not a medical diagnosis, treatment recommendation or clinical assessment.
 
 We may use information within Osmo to run, test, secure and improve these features, as this policy describes.
@@ -334,6 +352,8 @@ We keep personal information for as long as we need it to provide Osmo and for t
 **WHOOP information.** Osmo keeps WHOOP information while your WHOOP account is connected, so it can compare you with your own baseline over time. If you disconnect WHOOP, your raw values are hidden right away and the records are deleted 30 days later, including WHOOP values copied into check-in and practice records and into briefing text, unless you reconnect within those 30 days. Readiness labels created from your WHOOP data and stored in practice records are kept until you delete your account. If you delete your Osmo account, the WHOOP records are deleted immediately. See Sections 8 and 11.
 
 **Other Osmo records.** Your check-ins, journal entries, practice records, summaries and analytics events are kept until you delete your account. An eligibility record created when a person under 18 is turned away is kept for 365 days (see Section 11).
+
+**Feedback prompt answers.** Answers to the one-question feedback prompt are deleted after a year.
 
 **Access requests.** An access request that does not lead to an account is deleted automatically 90 days after it is submitted. A request that leads to an account is kept with that account and deleted when the account is deleted. If we email you a code, we keep a record of that email with your request (when it was sent, its subject line and whether Resend accepted it, but not its text), and it is deleted with the request. You can ask us to delete your request sooner using the contact information in Section 18.
 
@@ -353,10 +373,10 @@ Deletion starts when you confirm. Osmo does not hold your account in a recovery 
 
 When you confirm, Osmo does the following, in this order:
 
-1. Withdraws every Ozzy permission you have given and, if you turned on Ozzy's optional memory, asks the memory provider to erase it. That erasure can stay pending until the provider confirms it. If you never used Ozzy, there is nothing to withdraw.  
+1. Withdraws every Ozzy permission you have given and, if you turned on Ozzy's optional memory, erases it. If that step does not finish right away, Osmo keeps trying until it does. If you never used Ozzy, there is nothing to withdraw.  
 2. Asks WHOOP to revoke Osmo's access, so Osmo can no longer receive anything new from your WHOOP account.  
 3. Deletes the WHOOP records Osmo stored, and clears WHOOP values out of your daily briefings, check-in records and practice records.  
-4. Deletes your account record. Every record holding your information is linked to your account record and is deleted with it. That removes your access request, if you made one, your consent records, your email updates record, if you turned email updates on in the app, check-ins, journal entries, module progress and exercise completions, daily briefings, streak records, milestones, survey responses, emotional-context sessions, analytics events, your coach sharing links, and the Osmo summaries your coaches see.  
+4. Deletes your account record. Records holding your information are linked to your account record and are deleted with it, apart from the few described below. That removes your access request, if you made one, your consent records, your email updates record, if you turned email updates on in the app, check-ins, journal entries, module progress and exercise completions, daily briefings, streak records, milestones, survey responses, feedback notes, emotional-context sessions, body maps, My lines, Weekly Focus records, analytics events, your coach sharing links, and the Osmo summaries your coaches see.  
 5. If you signed in with Apple, asks Apple to revoke Osmo's sign-in authorization and deletes the Apple token Osmo stored. If Apple cannot be reached, the app tells you, and you can remove Osmo yourself in your Apple Account settings.  
 6. Deletes your login record.
 
@@ -366,7 +386,9 @@ Deleting your Osmo account does not delete information held by WHOOP, Apple, Goo
 
 A few records about the deletion itself are kept outside Osmo's database. Our server logs record that an account was deleted, using an internal account identifier rather than your name or email address. If a step of the deletion fails, an error report carrying that internal identifier is sent to our error monitoring provider. Deleting your account does not remove these operational records. How long they are kept depends on the retention settings of the hosting and monitoring providers we use. Those providers may also keep backups that contain your information until the backups expire on their own schedules.
 
-If you ever used Ozzy's optional memory with an outside provider, Osmo also keeps a purge receipt: a record that an erasure was requested and its status. The receipt has no name, email address or message text, only pseudonymous identifiers.
+Osmo's database also keeps a log of team changes, such as joining or leaving a team. An entry can carry your internal account identifier, but not your name, your email address or anything you wrote. Deleting your account does not remove these entries.
+
+If you ever used Ozzy's optional memory, Osmo also keeps a purge receipt: a record that an erasure was requested and its status. The receipt has no name, email address or message text, only pseudonymous identifiers.
 
 Disconnecting WHOOP is a separate action with a different result. Disconnecting stops new data right away and hides the WHOOP records Osmo already holds, and those records are deleted 30 days later. If you reconnect within 30 days, your history and your own baseline come back. Account deletion has no 30-day window: the WHOOP records are deleted when you confirm.
 
@@ -404,9 +426,10 @@ No method of sending or storing information is completely secure, so we cannot g
 
 * Download the WHOOP records Osmo holds about you  
 * Disconnect WHOOP  
+* Delete a check-in or a journal entry  
 * Turn coach sharing off  
 * Turn notifications off in your phone's settings  
-* Turn email updates on or off (Settings, Email updates)  
+* Turn email updates on or off, once the app offers them (Settings, Email updates)  
 * Delete your account
 
 **Email updates.** Every update email has a one-click unsubscribe link that works without signing in, and unsubscribing takes effect right away.
@@ -456,6 +479,7 @@ We may update this Privacy Policy when Osmo, our practices or the law changes. W
 
 Recent changes:
 
+* December 24, 2026: brought the policy in line with app version 1.1.0. Corrected how the app checks your age, what a coach can see, and which company delivers sign-in codes. Added the body map, My lines, Weekly Focus, position and school, the Today widget, dictation, reminder timing, follow-up emails from the Osmo team, and the team-change log that stays after an account is deleted. Said that email updates are not offered yet.
 * December 22, 2026: said who on the Osmo team, including contractors, can see an athlete's name, email address and activity in the app, and what that view leaves out. That access starts on December 29, 2026.
 * November 15, 2026: Osmo can now email your access code through Resend, its email provider. Described what that email can include, what Resend receives and the record we keep of it.
 * October 31, 2026: published a separate Consumer Health Data Privacy Policy for Washington, Nevada and similar state laws. Limited how health information is used: apart from improving Osmo with records of which features and practices you use, research and product development use only de-identified information, unless you consent. Corrected where to find Delete account in the app.

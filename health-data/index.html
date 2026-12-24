@@ -31,7 +31,7 @@
     <h1>Osmo Consumer Health Data Privacy Policy</h1>
     <p class="dateline">
       <span>Effective Date: October 31, 2026</span>
-      <span>Last Updated: October 31, 2026</span>
+      <span>Last Updated: December 24, 2026</span>
     </p>
   </div>
 
@@ -64,7 +64,7 @@
         <h3>What we collect</h3>
         <ul>
           <li><strong>WHOOP data, if you connect WHOOP:</strong> heart rate variability (HRV), resting heart rate, average and maximum heart rate, recovery, sleep duration, sleep performance and sleep stages, WHOOP cycles (each runs from one sleep to the next), day strain, blood oxygen (SpO2), skin temperature, respiratory rate and day energy expenditure.</li>
-          <li><strong>What you enter in Osmo:</strong> your check-in answers about how you feel, the emotions and situations you log, how you felt before and after an exercise, notes, journal entries and written reflections.</li>
+          <li><strong>What you enter in Osmo:</strong> your check-in answers about how you feel, where in your body you feel it and how it feels (if you mark this after a check-in), the emotions and situations you log, how you felt before and after an exercise, notes, journal entries, written reflections, My lines and your Weekly Focus.</li>
           <li><strong>What Osmo works out from that information:</strong> readiness labels (Push today, Train smart today or Recover today), the direction of your HRV trend, a quality label for your sleep, daily briefings, recommendations and alerts.</li>
           <li><strong>Records of how you use Osmo's practices:</strong> which exercises and modules you start and complete, your check-in activity and streaks, and app activity records. Even a record that you opened a practice can count as health data under these laws.</li>
         </ul>
@@ -95,17 +95,18 @@
       <section id="s4">
         <h2>4. Health Data We Share and Who Receives It</h2>
         <h3>Coaches you choose</h3>
-        <p>Nothing is shared with a coach until you turn on sharing with that coach. Once you do, the coach can see your name and email address, whether you checked in today, your check-in streak, the day you were last active, whether your latest summary is up to date, and an alert when a streak of 5 or more days ends.</p>
-        <p>If you also confirm that labels from your WHOOP data can be shared, the coach can see your readiness label for today and the last 14 days, the direction of your HRV trend, a quality label for your sleep, and an alert when you have been at Recover today for three days in a row.</p>
-        <p>Coaches also see combined practice results for their team, with no names or individual scores. Coaches never see your raw WHOOP values, journal entries, reflections or check-in answers. The Privacy Policy's <a href="/privacy/#s7">section on what coaches can see</a> has the complete list.</p>
+        <p>Nothing is shared with a coach until you turn on sharing with that coach. Once you do, the coach can see your name, whether you checked in today, your streak (days with both a check-in and a practice), the day you last finished a practice, whether your latest summary is up to date, a note when you have not checked in for 3 days, and an alert when a streak of 5 or more days ends. When you turn sharing on, that coach can see the past 14 days, including days before you shared or while sharing was off.</p>
+        <p>If WHOOP is connected, turning on sharing also shares labels made from your WHOOP data. The coach can then see your readiness label for today and the last 14 days, the direction of your HRV trend, a quality label for your sleep, and an alert when you have been at Recover today for three days in a row. If you connect WHOOP after you start sharing, these labels are shared from then on.</p>
+        <p>Coaches never see your raw WHOOP values, journal entries, reflections or check-in answers. The Privacy Policy's <a href="/privacy/#s7">section on what coaches can see</a> has the complete list.</p>
         <h3>Service providers</h3>
         <p>These service providers handle consumer health data on our behalf, under contracts that limit them to doing that work for us:</p>
         <ul>
           <li><strong>Supabase</strong> (database and sign-in) stores it.</li>
           <li><strong>Railway</strong> (server hosting) handles it while Osmo's server processes requests from the app.</li>
           <li><strong>Sentry</strong> (error monitoring) receives error reports. Osmo removes health values and written text from most reports before they are sent, but some crash reports and other details can still get through. The Privacy Policy's <a href="/privacy/#s6">section on error monitoring</a> explains the limits.</li>
-          <li><strong>Expo</strong> (push notifications) receives the text of each notification, if you allow notifications, and passes it to Apple's or Google's notification service. Notifications do not include WHOOP values, but a reminder can say whether you have finished today's check-in or practice.</li>
+          <li><strong>Expo</strong> (push notifications) receives the text of each notification, if you allow notifications, and passes it to Apple's or Google's notification service. Notifications do not include WHOOP values, but a reminder can say whether you have finished today's check-in or practice, and a Weekly Focus reminder can name the area you chose and how many days you marked.</li>
           <li><strong>Upstash</strong> (background jobs) receives account and WHOOP connection identifiers so it can schedule WHOOP syncs. It does not receive WHOOP health values.</li>
+          <li><strong>Resend</strong> (email) delivers follow-up emails from the Osmo team. An email can say that you have not opened Osmo for a while. Some follow-up emails are sent from a team member's Osmo mailbox, which Google provides, so Google handles those. It does not receive check-in answers, journal entries, readiness labels or WHOOP data.</li>
         </ul>
         <p>The full list of service providers, and what each one receives, is at <a href="/subprocessors/">legal.osmoperformance.com/subprocessors</a>.</p>
         <h3>Other cases</h3>
@@ -119,7 +120,7 @@
 
       <section id="s5">
         <h2>5. Your Consent and Choices</h2>
-        <p>We collect consumer health data only as needed to provide the features you ask for, such as connecting WHOOP or completing a check-in. Sharing with a coach is off until you turn it on, and labels from your WHOOP data need a separate confirmation. If we want to collect, use or share consumer health data in a way this policy does not describe, we will tell you and ask for your consent first.</p>
+        <p>We collect consumer health data only as needed to provide the features you ask for, such as connecting WHOOP or completing a check-in. Sharing with a coach is off until you turn it on, and turning it on also shares labels from your WHOOP data if WHOOP is connected. If we want to collect, use or share consumer health data in a way this policy does not describe, we will tell you and ask for your consent first.</p>
         <p>You can withdraw your consent at any time:</p>
         <ul>
           <li>Disconnect WHOOP (Profile, then Settings, then WHOOP). Osmo stops receiving WHOOP data right away and deletes the WHOOP records it holds 30 days later. Readiness labels made from your WHOOP data stay until you delete your account.</li>
@@ -134,7 +135,7 @@
         <p>You have the right to:</p>
         <ul>
           <li>Confirm whether we collect, share or sell your consumer health data, and get a copy of it, together with a list of every third party and affiliate we have shared it with and an email address or online way to contact each one</li>
-          <li>See and correct it. Much of it is shown in the app, and you can download your WHOOP records (Profile, then Settings, then WHOOP). To correct anything, email us.</li>
+          <li>See and correct it. Much of it is shown in the app, and you can download your WHOOP records (Profile, then Settings, then WHOOP). You can delete a check-in or a journal entry in the app. To correct anything else, email us.</li>
           <li>Withdraw your consent, or ask us to stop collecting or sharing it</li>
           <li>Have your consumer health data deleted</li>
         </ul>
